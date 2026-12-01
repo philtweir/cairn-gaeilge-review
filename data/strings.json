@@ -1,0 +1,1447 @@
+[
+ {
+  "id": "model/Person",
+  "section": "Model names",
+  "source": "Person",
+  "ga": "Duine",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "model/Place",
+  "section": "Model names",
+  "source": "Place",
+  "ga": "Áit",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "model/Event",
+  "section": "Model names",
+  "source": "Event",
+  "ga": "Imeacht",
+  "doubt": "'Imeacht' for a game event; 'Eachtra' may be the more natural word in play",
+  "new": false,
+  "where": [
+   {
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "model/Group",
+  "section": "Model names",
+  "source": "Group",
+  "ga": "Grúpa",
+  "doubt": "'Dream' or 'Buíon' might be more natural for a band of people",
+  "new": false,
+  "where": [
+   {
+    "graph": "b4000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "model/Rule",
+  "section": "Model names",
+  "source": "Rule",
+  "ga": "Riail",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "graph": "b5000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Label",
+  "section": "Field names",
+  "source": "Label",
+  "ga": "Ainm",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1000000-0000-4000-8000-00000000000a",
+      "node": "b1000000-0000-4000-8000-00000000000b",
+      "alias": "label"
+     },
+     {
+      "graph": "b2000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b2000000-0000-4000-8000-00000000000a",
+      "node": "b2000000-0000-4000-8000-00000000000b",
+      "alias": "label"
+     },
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3000000-0000-4000-8000-00000000000a",
+      "node": "b3000000-0000-4000-8000-00000000000b",
+      "alias": "label"
+     },
+     {
+      "graph": "b4000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b4000000-0000-4000-8000-00000000000a",
+      "node": "b4000000-0000-4000-8000-00000000000b",
+      "alias": "label"
+     },
+     {
+      "graph": "b5000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b5000000-0000-4000-8000-00000000000a",
+      "node": "b5000000-0000-4000-8000-00000000000b",
+      "alias": "label"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Also Known As",
+  "section": "Field names",
+  "source": "Also Known As",
+  "ga": "Leasainm",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1100000-0000-4000-8000-00000000000a",
+      "node": "b1100000-0000-4000-8000-00000000000b",
+      "alias": "epithet"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Role",
+  "section": "Field names",
+  "source": "Role",
+  "ga": "Ról",
+  "doubt": "'Ceird' or 'Gairm' might fit an occupation better",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1200000-0000-4000-8000-00000000000a",
+      "node": "b1200000-0000-4000-8000-00000000000b",
+      "alias": "role"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Born",
+  "section": "Field names",
+  "source": "Born",
+  "ga": "Rugadh",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1300000-0000-4000-8000-00000000000a",
+      "node": "b1300000-0000-4000-8000-00000000000b",
+      "alias": "born"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Lives In",
+  "section": "Field names",
+  "source": "Lives In",
+  "ga": "Áit chónaithe",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1400000-0000-4000-8000-00000000000a",
+      "node": "b1400000-0000-4000-8000-00000000000b",
+      "alias": "lives_in"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Member Of",
+  "section": "Field names",
+  "source": "Member Of",
+  "ga": "Ball de",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1500000-0000-4000-8000-00000000000a",
+      "node": "b1500000-0000-4000-8000-00000000000b",
+      "alias": "member_of"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Kind",
+  "section": "Field names",
+  "source": "Kind",
+  "ga": "Cineál",
+  "doubt": "Ulster often says 'Cineál' / 'Sórt'; kept the standard word",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b2000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b2100000-0000-4000-8000-00000000000a",
+      "node": "b2100000-0000-4000-8000-00000000000b",
+      "alias": "kind"
+     },
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3400000-0000-4000-8000-00000000000a",
+      "node": "b3400000-0000-4000-8000-00000000000b",
+      "alias": "kind"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Within",
+  "section": "Field names",
+  "source": "Within",
+  "ga": "Taobh istigh de",
+  "doubt": "Ulster 'taobh istigh de'; standard 'laistigh de'",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b2000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b2200000-0000-4000-8000-00000000000a",
+      "node": "b2200000-0000-4000-8000-00000000000b",
+      "alias": "within"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/When",
+  "section": "Field names",
+  "source": "When",
+  "ga": "Cá huair",
+  "doubt": "Ulster 'cá huair' for 'when'; standard 'cathain'",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3100000-0000-4000-8000-00000000000a",
+      "node": "b3100000-0000-4000-8000-00000000000b",
+      "alias": "when"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Took Place At",
+  "section": "Field names",
+  "source": "Took Place At",
+  "ga": "Áit an imeachta",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3200000-0000-4000-8000-00000000000a",
+      "node": "b3200000-0000-4000-8000-00000000000b",
+      "alias": "took_place_at"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Participants",
+  "section": "Field names",
+  "source": "Participants",
+  "ga": "Rannpháirtithe",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3300000-0000-4000-8000-00000000000a",
+      "node": "b3300000-0000-4000-8000-00000000000b",
+      "alias": "participants"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Account",
+  "section": "Field names",
+  "source": "Account",
+  "ga": "Cuntas",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b3000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b3500000-0000-4000-8000-00000000000a",
+      "node": "b3500000-0000-4000-8000-00000000000b",
+      "alias": "account"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Seat",
+  "section": "Field names",
+  "source": "Seat",
+  "ga": "Ceanncheathrú",
+  "doubt": "for a guild's seat; 'Áras' is another option",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b4000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b4100000-0000-4000-8000-00000000000a",
+      "node": "b4100000-0000-4000-8000-00000000000b",
+      "alias": "seat"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Founded",
+  "section": "Field names",
+  "source": "Founded",
+  "ga": "Bunaíodh",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b4000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b4200000-0000-4000-8000-00000000000a",
+      "node": "b4200000-0000-4000-8000-00000000000b",
+      "alias": "founded"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Category",
+  "section": "Field names",
+  "source": "Category",
+  "ga": "Catagóir",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b5000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b5100000-0000-4000-8000-00000000000a",
+      "node": "b5100000-0000-4000-8000-00000000000b",
+      "alias": "category"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "field/Text",
+  "section": "Field names",
+  "source": "Text",
+  "ga": "Téacs",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b5000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b5200000-0000-4000-8000-00000000000a",
+      "node": "b5200000-0000-4000-8000-00000000000b",
+      "alias": "text"
+     }
+    ]
+   }
+  ],
+  "withheld": false,
+  "group": "schema"
+ },
+ {
+  "id": "collection/Roles",
+  "section": "Vocabulary names",
+  "source": "Roles",
+  "ga": "Róil",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Innkeeper",
+  "section": "Vocabulary terms",
+  "source": "Innkeeper",
+  "ga": "Óstóir",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000001",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Innkeeper/alt/taverner",
+  "section": "Vocabulary terms (alternative labels)",
+  "source": "taverner",
+  "ga": "tábhairneoir",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000001",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Innkeeper/note",
+  "section": "Vocabulary scope notes",
+  "source": "Keeps an inn or tavern and its guests.",
+  "ga": "Duine a choinníonn teach ósta nó tábhairne agus a thugann aire dá chuid aíonna.",
+  "doubt": "'dá chuid aíonna' (Ulster likes 'cuid' with a plural possessed noun)",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000001",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Smith",
+  "section": "Vocabulary terms",
+  "source": "Smith",
+  "ga": "Gabha",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000002",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Smith/alt/blacksmith",
+  "section": "Vocabulary terms (alternative labels)",
+  "source": "blacksmith",
+  "ga": "gabha dubh",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000002",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Warden",
+  "section": "Vocabulary terms",
+  "source": "Warden",
+  "ga": "Maor",
+  "doubt": "'Maor' covers steward/warden/keeper; 'Coimeádaí' is the alternative",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000003",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Ferryman",
+  "section": "Vocabulary terms",
+  "source": "Ferryman",
+  "ga": "Farantóir",
+  "doubt": "'farantóir' is in Ó Dónaill for ferryman but is rare; 'fear farantóireachta' / 'bádóir' are the alternatives",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000004",
+    "collection": "d1000000-0000-4000-8000-000000000001"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "collection/Place Types",
+  "section": "Vocabulary names",
+  "source": "Place Types",
+  "ga": "Cineálacha Áite",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Inn",
+  "section": "Vocabulary terms",
+  "source": "Inn",
+  "ga": "Teach ósta",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000011",
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Tower",
+  "section": "Vocabulary terms",
+  "source": "Tower",
+  "ga": "Túr",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000012",
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Tower/note",
+  "section": "Vocabulary scope notes",
+  "source": "A tall fortified structure.",
+  "ga": "Foirgneamh ard daingnithe.",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000012",
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Village",
+  "section": "Vocabulary terms",
+  "source": "Village",
+  "ga": "Sráidbhaile",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000013",
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Ford",
+  "section": "Vocabulary terms",
+  "source": "Ford",
+  "ga": "Áth",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000014",
+    "collection": "d1000000-0000-4000-8000-000000000002"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "collection/Event Types",
+  "section": "Vocabulary names",
+  "source": "Event Types",
+  "ga": "Cineálacha Imeachta",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "collection": "d1000000-0000-4000-8000-000000000003"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Battle",
+  "section": "Vocabulary terms",
+  "source": "Battle",
+  "ga": "Cath",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000021",
+    "collection": "d1000000-0000-4000-8000-000000000003"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Fire",
+  "section": "Vocabulary terms",
+  "source": "Fire",
+  "ga": "Dóiteán",
+  "doubt": "a destructive fire; 'Tine' is just fire",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000022",
+    "collection": "d1000000-0000-4000-8000-000000000003"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Meeting",
+  "section": "Vocabulary terms",
+  "source": "Meeting",
+  "ga": "Cruinniú",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000023",
+    "collection": "d1000000-0000-4000-8000-000000000003"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "collection/Rule Categories",
+  "section": "Vocabulary names",
+  "source": "Rule Categories",
+  "ga": "Catagóirí Rialacha",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "collection": "d1000000-0000-4000-8000-000000000004"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Combat",
+  "section": "Vocabulary terms",
+  "source": "Combat",
+  "ga": "Comhrac",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000031",
+    "collection": "d1000000-0000-4000-8000-000000000004"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Morale",
+  "section": "Vocabulary terms",
+  "source": "Morale",
+  "ga": "Meanma",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000032",
+    "collection": "d1000000-0000-4000-8000-000000000004"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "concept/Travel",
+  "section": "Vocabulary terms",
+  "source": "Travel",
+  "ga": "Taisteal",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "concept": "d0000000-0000-4000-8000-000000000033",
+    "collection": "d1000000-0000-4000-8000-000000000004"
+   }
+  ],
+  "withheld": false,
+  "group": "vocabulary"
+ },
+ {
+  "id": "record/event/01/name",
+  "section": "Record names (event)",
+  "source": "The Burning of Cael Tower",
+  "ga": "Dó Thúr Chaeil",
+  "doubt": "verbal noun 'dó' + lenited definite genitive",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000001",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "string/cb6e3f13c5",
+  "section": "Field text (event: Dó Thúr Chaeil)",
+  "source": "The tower burned for two nights. Nobody saw who set it.",
+  "ga": "Bhí an túr trí thine ar feadh dhá oíche. Chan fhaca duine ar bith cé a chuir an tine leis.",
+  "doubt": "Ulster negative 'chan fhaca'; 'cé a chuir an tine leis' may want 'cé a chuir trí thine é'",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000001",
+    "graph": "b3000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b3500000-0000-4000-8000-00000000000a",
+    "node": "b3500000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/event/02/name",
+  "section": "Record names (event)",
+  "source": "The Ferrymen's Moot",
+  "ga": "Dáil na bhFarantóirí",
+  "doubt": "'dáil' for an assembly; genitive plural with eclipsis",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000002",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "account/event/02",
+  "section": "Field text (event: Dáil na bhFarantóirí)",
+  "source": "NEW: The ferrymen gathered in the Gilded Eel to settle the tolls of the ford. Maera was present as a witness.",
+  "ga": "Chruinnigh na farantóirí san Eascann Órga le táillí an átha a shocrú. Bhí Maera i láthair mar fhinné.",
+  "doubt": "",
+  "new": true,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000002",
+    "graph": "b3000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b3500000-0000-4000-8000-00000000000a",
+    "node": "b3500000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "record/event/03/name",
+  "section": "Record names (event)",
+  "source": "Skirmish at Marrow Ford",
+  "ga": "An Scirmis ag Áth an Smeara",
+  "doubt": "'scirmis' is a dictionary word but bookish; 'An Troid ag Áth an Smeara' is plainer",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000003",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "account/event/03",
+  "section": "Field text (event: An Scirmis ag Áth an Smeara)",
+  "source": "NEW: Robbers attacked the ford; Brannoc Mac Dara drove them off.",
+  "ga": "Rinne robálaithe ionsaí ar an áth; chuir Brannoc Mac Dara an ruaig orthu.",
+  "doubt": "",
+  "new": true,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000003",
+    "graph": "b3000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b3500000-0000-4000-8000-00000000000a",
+    "node": "b3500000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "record/event/04/name",
+  "section": "Record names (event)",
+  "source": "The Founding Feast",
+  "ga": "Féasta an Bhunaithe",
+  "doubt": "'bunú', gen. 'bunaithe'",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000004",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "record/event/05/name",
+  "section": "Record names (event)",
+  "source": "A Quiet Bargain",
+  "ga": "Margadh Ciúin",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000005",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000005"
+ },
+ {
+  "id": "record/event/06/name",
+  "section": "Record names (event)",
+  "source": "The Long Watch",
+  "ga": "An Fhaire Fhada",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "63000000-0000-4000-8000-000000000006",
+    "graph": "b3000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:63000000-0000-4000-8000-000000000006"
+ },
+ {
+  "id": "record/group/01/name",
+  "section": "Record names (group)",
+  "source": "The Ferrymen",
+  "ga": "Na Farantóirí",
+  "doubt": "see 'Farantóir'",
+  "new": false,
+  "where": [
+   {
+    "resource": "64000000-0000-4000-8000-000000000001",
+    "graph": "b4000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:64000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/group/01/description",
+  "section": "Descriptions (group)",
+  "source": "Those who work the Marrow crossings.",
+  "ga": "Iad siúd a oibríonn na trasnuithe ar an Smior.",
+  "doubt": "plural 'trasnuithe'",
+  "new": false,
+  "where": [
+   {
+    "resource": "64000000-0000-4000-8000-000000000001",
+    "graph": "b4000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:64000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/person/01/name",
+  "section": "Record names (person)",
+  "source": "Brannoc Reed",
+  "ga": "Brannoc Ó Riada",
+  "doubt": "invented given name kept; surname swapped for an Ó-surname so it declines (gen. Bhrannoic Uí Riada)",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000001",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/person/01/description",
+  "section": "Descriptions (person)",
+  "source": "NEW: Innkeeper of the Gilded Eel in Hollowmere. He has been one of the Ferrymen since he was young, and Isolda often drinks at his place.",
+  "ga": "Óstóir na hEascainne Órga i mBaile an Locha. Tá sé ar dhuine de na Farantóirí ó bhí sé óg, agus is minic Isolda ag ól tigh Bhrannoic.",
+  "doubt": "'tigh Bhrannoic' (at Brannoc's) is common in Ulster but check; genitive of an invented name is a guess",
+  "new": true,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000001",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "string/3d5389d662",
+  "section": "Field text (person: Brannoc Ó Riada)",
+  "source": "Old Bran",
+  "ga": "Sean-Bhran",
+  "doubt": "'Bran' as the short form; lenited after 'sean-'",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000001",
+    "graph": "b1000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b1100000-0000-4000-8000-00000000000a",
+    "node": "b1100000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/person/02/name",
+  "section": "Record names (person)",
+  "source": "Brannoc Vale",
+  "ga": "Brannoc Mac Dara",
+  "doubt": "surname swapped for a Mac-surname (gen. Bhrannoic Mhic Dara)",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000002",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "record/person/02/description",
+  "section": "Descriptions (person)",
+  "source": "NEW: Warden of Cael Tower. He fought at Marrow Ford and has stood guard ever since.",
+  "ga": "Maor Thúr Chaeil. Throid sé ag Áth an Smeara agus tá sé ar garda ó shin.",
+  "doubt": "'Maor Thúr Chaeil': lenition of a definite proper noun in the genitive; 'ar garda' may want 'ar gharda'",
+  "new": true,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000002",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "record/person/03/name",
+  "section": "Record names (person)",
+  "source": "Maera Tolland",
+  "ga": "Maera Ní Tholainn",
+  "doubt": "invented; 'Ní Tholainn' is not a real surname (gen./voc. Mhaera)",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000003",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "record/person/03/description",
+  "section": "Descriptions (person)",
+  "source": "NEW: A smith in Hollowmere. She made a sword for Brannoc Mac Dara.",
+  "ga": "Gabha i mBaile an Locha. Rinne sí claíomh do Bhrannoc Mac Dara.",
+  "doubt": "",
+  "new": true,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000003",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "record/person/04/name",
+  "section": "Record names (person)",
+  "source": "Ysolde Marr",
+  "ga": "Isolda Ní Mharra",
+  "doubt": "invented; 'Ní Mharra' is not a real surname",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000004",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "record/person/04/description",
+  "section": "Descriptions (person)",
+  "source": "NEW: A ferryman at Marrow Ford. She was seen at Cael Tower the night it was burned.",
+  "ga": "Farantóir ag Áth an Smeara. Chonacthas í ag Túr Chaeil an oíche a dódh é.",
+  "doubt": "'a dódh é' (past autonomous of dóigh)",
+  "new": true,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000004",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "string/b78e1a9105",
+  "section": "Field text (person: Isolda Ní Mharra)",
+  "source": "the Eel",
+  "ga": "an Eascann",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000004",
+    "graph": "b1000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b1100000-0000-4000-8000-00000000000a",
+    "node": "b1100000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "record/person/05/name",
+  "section": "Record names (person)",
+  "source": "Dunmor Hale",
+  "ga": "Dunmór Ó hEala",
+  "doubt": "invented; chosen for the h-prefix (gen. Dhunmóir Uí Eala)",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000005",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000005"
+ },
+ {
+  "id": "record/person/05/description",
+  "section": "Descriptions (person)",
+  "source": "NEW: An innkeeper at Marrow Ford; he has no love for the Ferrymen.",
+  "ga": "Óstóir ag Áth an Smeara; níl dáimh ar bith aige leis na Farantóirí.",
+  "doubt": "Ulster might say 'chan fhuil'; 'níl' kept as safe",
+  "new": true,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000005",
+    "graph": "b1000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:61000000-0000-4000-8000-000000000005"
+ },
+ {
+  "id": "record/place/01/name",
+  "section": "Record names (place)",
+  "source": "Hollowmere",
+  "ga": "Baile an Locha",
+  "doubt": "translated freely ('the town of the lake'), not a rendering of 'hollow mere'; chosen so that it takes eclipsis (i mBaile an Locha)",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000001",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/place/01/description",
+  "section": "Descriptions (place)",
+  "source": "A fen village on the Mere road.",
+  "ga": "Sráidbhaile seascainn ar bhóthar an Locha.",
+  "doubt": "'seascann' for fen",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000001",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/place/02/name",
+  "section": "Record names (place)",
+  "source": "The Gilded Eel",
+  "ga": "An Eascann Órga",
+  "doubt": "gen. na hEascainne Órga",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000002",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "record/place/02/description",
+  "section": "Descriptions (place)",
+  "source": "An inn by the water, known for its eel pie.",
+  "ga": "Teach ósta cois uisce a bhfuil clú ar a phióg eascainne.",
+  "doubt": "'clú ar a phióg eascainne'; Ulster 'cois na habhna' not used",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000002",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000002"
+ },
+ {
+  "id": "record/place/03/name",
+  "section": "Record names (place)",
+  "source": "Cael Tower",
+  "ga": "Túr Chaeil",
+  "doubt": "'Cael' kept and given a genitive 'Chaeil' by analogy; a native speaker may prefer 'Túr Caeil' or another shape",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000003",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "record/place/03/description",
+  "section": "Descriptions (place)",
+  "source": "A ruined tower above the ford.",
+  "ga": "Túr ina fhothrach os cionn an átha.",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000003",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000003"
+ },
+ {
+  "id": "record/place/04/name",
+  "section": "Record names (place)",
+  "source": "Marrow Ford",
+  "ga": "Áth an Smeara",
+  "doubt": "'smior' (marrow), gen. 'smeara'; the river is 'an Smior'",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000004",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "record/place/04/description",
+  "section": "Descriptions (place)",
+  "source": "The only crossing of the Marrow for a day's walk.",
+  "ga": "An t-aon trasnú ar an Smior taobh istigh de shiúl lae.",
+  "doubt": "Ulster 'taobh istigh de'; 'trasnú' for a crossing place may want 'áit trasnaithe'",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000004",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000004"
+ },
+ {
+  "id": "record/place/05/name",
+  "section": "Record names (place)",
+  "source": "Greywatch",
+  "ga": "An Fhaire Liath",
+  "doubt": "'the grey watch'; gen. na Faire Léithe",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000005",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000005"
+ },
+ {
+  "id": "record/place/05/description",
+  "section": "Descriptions (place)",
+  "source": "A watch tower, still garrisoned.",
+  "ga": "Túr faire a bhfuil garastún ann go fóill.",
+  "doubt": "Ulster 'go fóill' (standard also 'fós')",
+  "new": false,
+  "where": [
+   {
+    "resource": "62000000-0000-4000-8000-000000000005",
+    "graph": "b2000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "record:62000000-0000-4000-8000-000000000005"
+ },
+ {
+  "id": "record/rule/01/name",
+  "section": "Record names (rule)",
+  "source": "Morale",
+  "ga": "Meanma",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000001",
+    "graph": "b5000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ },
+ {
+  "id": "string/0fc4cf2d06",
+  "section": "Field text (rule: Meanma)",
+  "source": "Enemies must pass a WIL save to avoid fleeing when they take their first casualty, and again when they lose half their number.",
+  "ga": "Caithfidh naimhde sábháil WIL a dhéanamh le gan teitheadh nuair a chailleann siad an chéad duine, agus arís nuair a chailleann siad leath a líon.",
+  "doubt": "game terms: 'sábháil WIL' keeps the English stat code; 'le gan teitheadh' (Ulster 'le' + verbal noun for purpose) is a guess; no published Irish Cairn terminology was consulted",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000001",
+    "graph": "b5000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b5200000-0000-4000-8000-00000000000a",
+    "node": "b5200000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ },
+ {
+  "id": "record/rule/02/name",
+  "section": "Record names (rule)",
+  "source": "Dual Weapons",
+  "ga": "Dhá Arm",
+  "doubt": "'two weapons'; no established game term known to the author",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000002",
+    "graph": "b5000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ },
+ {
+  "id": "string/86db591b4d",
+  "section": "Field text (rule: Dhá Arm)",
+  "source": "An attacker with a weapon in each hand rolls both damage dice and keeps the higher.",
+  "ga": "Ionsaitheoir a bhfuil arm i ngach lámh aige, caitheann sé an dá dhísle damáiste agus coinníonn sé an ceann is airde.",
+  "doubt": "'i ngach lámh' (dative 'láimh' also possible); 'dísle damáiste'",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000002",
+    "graph": "b5000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b5200000-0000-4000-8000-00000000000a",
+    "node": "b5200000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ },
+ {
+  "id": "record/rule/03/name",
+  "section": "Record names (rule)",
+  "source": "Travel by Water",
+  "ga": "Taisteal ar Uisce",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000003",
+    "graph": "b5000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ },
+ {
+  "id": "string/299ae85410",
+  "section": "Field text (rule: Taisteal ar Uisce)",
+  "source": "Crossing a ford in flood needs a STR save; on a failure the character is swept downstream.",
+  "ga": "Le háth a thrasnú agus tuile ann, tá sábháil STR de dhíth; má theipeann ar an charachtar, scuabtar leis an tsruth é.",
+  "doubt": "Ulster 'de dhíth' (needed) and lenition after preposition + article ('ar an charachtar'); 'leis an tsruth'",
+  "new": false,
+  "where": [
+   {
+    "resource": "65000000-0000-4000-8000-000000000003",
+    "graph": "b5000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b5200000-0000-4000-8000-00000000000a",
+    "node": "b5200000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": false,
+  "group": "rules"
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "id": "model/Informant",
+  "section": "Model names",
+  "source": "Informant",
+  "ga": "Brathadóir",
+  "doubt": "'Spiaire' is the other candidate",
+  "new": false,
+  "where": [
+   {
+    "graph": "b6000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": true,
+  "group": "schema"
+ },
+ {
+  "id": "field/Handler",
+  "section": "Field names",
+  "source": "Handler",
+  "ga": "Láimhseálaí",
+  "doubt": "spycraft sense of 'handler'; unsure there is an established word",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1600000-0000-4000-8000-00000000000a",
+      "node": "b1600000-0000-4000-8000-00000000000b",
+      "alias": "handler"
+     }
+    ]
+   }
+  ],
+  "withheld": true,
+  "group": "schema"
+ },
+ {
+  "id": "field/Secret Notes",
+  "section": "Field names",
+  "source": "Secret Notes",
+  "ga": "Nótaí rúnda",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b1000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b1700000-0000-4000-8000-00000000000a",
+      "node": "b1700000-0000-4000-8000-00000000000b",
+      "alias": "secret_notes"
+     }
+    ]
+   }
+  ],
+  "withheld": true,
+  "group": "schema"
+ },
+ {
+  "id": "field/Watches",
+  "section": "Field names",
+  "source": "Watches",
+  "ga": "Ag faire ar",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b6000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b6100000-0000-4000-8000-00000000000a",
+      "node": "b6100000-0000-4000-8000-00000000000b",
+      "alias": "watches"
+     }
+    ]
+   }
+  ],
+  "withheld": true,
+  "group": "schema"
+ },
+ {
+  "id": "field/Cover",
+  "section": "Field names",
+  "source": "Cover",
+  "ga": "Bréagriocht",
+  "doubt": "for a spy's cover identity",
+  "new": false,
+  "where": [
+   {
+    "fields": [
+     {
+      "graph": "b6000000-0000-4000-8000-0000000000a0",
+      "nodegroup": "b6200000-0000-4000-8000-00000000000a",
+      "node": "b6200000-0000-4000-8000-00000000000b",
+      "alias": "cover"
+     }
+    ]
+   }
+  ],
+  "withheld": true,
+  "group": "schema"
+ },
+ {
+  "id": "record/informant/01/name",
+  "section": "Record names (informant)",
+  "source": "Sable Wren",
+  "ga": "Sable Dreoilín",
+  "doubt": "given name kept, surname translated ('wren')",
+  "new": false,
+  "where": [
+   {
+    "resource": "66000000-0000-4000-8000-000000000001",
+    "graph": "b6000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": true,
+  "group": "record:66000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "record/informant/01/description",
+  "section": "Descriptions (informant)",
+  "source": "A pedlar who is not one.",
+  "ga": "Mangaire nach mangaire í.",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "66000000-0000-4000-8000-000000000001",
+    "graph": "b6000000-0000-4000-8000-0000000000a0"
+   }
+  ],
+  "withheld": true,
+  "group": "record:66000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "string/e9c3052a70",
+  "section": "Field text (informant: Sable Dreoilín)",
+  "source": "pedlar",
+  "ga": "mangaire",
+  "doubt": "",
+  "new": false,
+  "where": [
+   {
+    "resource": "66000000-0000-4000-8000-000000000001",
+    "graph": "b6000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b6200000-0000-4000-8000-00000000000a",
+    "node": "b6200000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": true,
+  "group": "record:66000000-0000-4000-8000-000000000001"
+ },
+ {
+  "id": "string/41d8181169",
+  "section": "Field text (person: Brannoc Ó Riada)",
+  "source": "smuggles saltpetre",
+  "ga": "bíonn sé ag smuigleáil sailpítir",
+  "doubt": "'sailpítear', gen. 'sailpítir'",
+  "new": false,
+  "where": [
+   {
+    "resource": "61000000-0000-4000-8000-000000000001",
+    "graph": "b1000000-0000-4000-8000-0000000000a0",
+    "nodegroup": "b1700000-0000-4000-8000-00000000000a",
+    "node": "b1700000-0000-4000-8000-00000000000b"
+   }
+  ],
+  "withheld": true,
+  "group": "record:61000000-0000-4000-8000-000000000001"
+ }
+]

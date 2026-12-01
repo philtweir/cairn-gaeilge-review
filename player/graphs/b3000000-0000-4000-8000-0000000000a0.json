@@ -1,0 +1,575 @@
+{
+  "graph": [
+    {
+      "cards": [
+        {
+          "active": true,
+          "cardid": "5e8c10ea-70da-58b1-88ce-154d1d7b05ec",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Label",
+            "ga": "Ainm"
+          },
+          "nodegroup_id": "b3000000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "e6b7db39-2725-5ecf-bc37-f03706ba748e",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "When",
+            "ga": "Cá huair"
+          },
+          "nodegroup_id": "b3100000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "f6c90124-5d49-5e50-9eb7-a8538d33fbff",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Took Place At",
+            "ga": "Áit an imeachta"
+          },
+          "nodegroup_id": "b3200000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "41541f45-b18a-5695-99e6-a385d63ed67a",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Participants",
+            "ga": "Rannpháirtithe"
+          },
+          "nodegroup_id": "b3300000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "e97f3603-86ab-52a6-875d-af655edb8fd3",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Kind",
+            "ga": "Cineál"
+          },
+          "nodegroup_id": "b3400000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "f4f5ad93-3bbe-58f0-9d92-4c7cbf4cfbd7",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Account",
+            "ga": "Cuntas"
+          },
+          "nodegroup_id": "b3500000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        }
+      ],
+      "cards_x_nodes_x_widgets": [
+        {
+          "card_id": "5e8c10ea-70da-58b1-88ce-154d1d7b05ec",
+          "config": {},
+          "id": "e7b45a28-bb61-5b1a-ab75-e89a226d0bc7",
+          "label": {
+            "en": "Label",
+            "ga": "Ainm"
+          },
+          "node_id": "b3000000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "e6b7db39-2725-5ecf-bc37-f03706ba748e",
+          "config": {},
+          "id": "ed952097-6af6-5234-a5cd-66ad1cb10d63",
+          "label": {
+            "en": "When",
+            "ga": "Cá huair"
+          },
+          "node_id": "b3100000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "f6c90124-5d49-5e50-9eb7-a8538d33fbff",
+          "config": {},
+          "id": "a861c6a4-b30d-5bff-9157-8ad8af3a5d4c",
+          "label": {
+            "en": "Took Place At",
+            "ga": "Áit an imeachta"
+          },
+          "node_id": "b3200000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "41541f45-b18a-5695-99e6-a385d63ed67a",
+          "config": {},
+          "id": "65606388-2727-5fee-9fd8-52dab3a3531e",
+          "label": {
+            "en": "Participants",
+            "ga": "Rannpháirtithe"
+          },
+          "node_id": "b3300000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "e97f3603-86ab-52a6-875d-af655edb8fd3",
+          "config": {},
+          "id": "b21cdef9-2f27-5003-b1d0-d1535de94f91",
+          "label": {
+            "en": "Kind",
+            "ga": "Cineál"
+          },
+          "node_id": "b3400000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "f4f5ad93-3bbe-58f0-9d92-4c7cbf4cfbd7",
+          "config": {},
+          "id": "c07c2fc7-452e-5b0d-ace4-5e442111a0f7",
+          "label": {
+            "en": "Account",
+            "ga": "Cuntas"
+          },
+          "node_id": "b3500000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        }
+      ],
+      "edges": [
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "label-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3000000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3000000-0000-4000-8000-00000000000a",
+          "edgeid": "label-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3000000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "when-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3100000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3100000-0000-4000-8000-00000000000a",
+          "edgeid": "when-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3100000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "took_place_at-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3200000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3200000-0000-4000-8000-00000000000a",
+          "edgeid": "took_place_at-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3200000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "participants-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3300000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3300000-0000-4000-8000-00000000000a",
+          "edgeid": "participants-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3300000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "kind-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3400000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3400000-0000-4000-8000-00000000000a",
+          "edgeid": "kind-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3400000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b3f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "account-e1",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3500000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b3500000-0000-4000-8000-00000000000a",
+          "edgeid": "account-e2",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b3500000-0000-4000-8000-00000000000b"
+        }
+      ],
+      "graphid": "b3000000-0000-4000-8000-0000000000a0",
+      "name": {
+        "en": "Event",
+        "ga": "Imeacht"
+      },
+      "nodegroups": [
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3000000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3100000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3200000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3300000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3400000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b3500000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        }
+      ],
+      "nodes": [
+        {
+          "alias": "event",
+          "datatype": "semantic",
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "istopnode": true,
+          "name": "Event",
+          "nodeid": "b3f00000-0000-4000-8000-0000000000a1",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E5_Event"
+          ]
+        },
+        {
+          "alias": "label_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Label group",
+          "nodegroup_id": "b3000000-0000-4000-8000-00000000000a",
+          "nodeid": "b3000000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "label",
+          "config": {},
+          "datatype": "string",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Label",
+          "nodegroup_id": "b3000000-0000-4000-8000-00000000000a",
+          "nodeid": "b3000000-0000-4000-8000-00000000000b",
+          "ontologyclass": null,
+          "parentproperty": null,
+          "sortorder": 0
+        },
+        {
+          "alias": "when_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "When group",
+          "nodegroup_id": "b3100000-0000-4000-8000-00000000000a",
+          "nodeid": "b3100000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "when",
+          "config": {},
+          "datatype": "edtf",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "When",
+          "nodegroup_id": "b3100000-0000-4000-8000-00000000000a",
+          "nodeid": "b3100000-0000-4000-8000-00000000000b",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span"
+          ],
+          "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
+          "sortorder": 0
+        },
+        {
+          "alias": "took_place_at_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Took Place At group",
+          "nodegroup_id": "b3200000-0000-4000-8000-00000000000a",
+          "nodeid": "b3200000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "took_place_at",
+          "config": {
+            "graphs": [
+              {
+                "graphid": "b2000000-0000-4000-8000-0000000000a0"
+              }
+            ]
+          },
+          "datatype": "resource-instance-list",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Took Place At",
+          "nodegroup_id": "b3200000-0000-4000-8000-00000000000a",
+          "nodeid": "b3200000-0000-4000-8000-00000000000b",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E53_Place"
+          ],
+          "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at",
+          "sortorder": 0
+        },
+        {
+          "alias": "participants_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Participants group",
+          "nodegroup_id": "b3300000-0000-4000-8000-00000000000a",
+          "nodeid": "b3300000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "participants",
+          "config": {
+            "graphs": [
+              {
+                "graphid": "b1000000-0000-4000-8000-0000000000a0"
+              }
+            ]
+          },
+          "datatype": "resource-instance-list",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Participants",
+          "nodegroup_id": "b3300000-0000-4000-8000-00000000000a",
+          "nodeid": "b3300000-0000-4000-8000-00000000000b",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E21_Person"
+          ],
+          "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P11_had_participant",
+          "sortorder": 0
+        },
+        {
+          "alias": "kind_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Kind group",
+          "nodegroup_id": "b3400000-0000-4000-8000-00000000000a",
+          "nodeid": "b3400000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "kind",
+          "config": {
+            "controlledList": "d1000000-0000-4000-8000-000000000003"
+          },
+          "datatype": "reference",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Kind",
+          "nodegroup_id": "b3400000-0000-4000-8000-00000000000a",
+          "nodeid": "b3400000-0000-4000-8000-00000000000b",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E55_Type"
+          ],
+          "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+          "sortorder": 0
+        },
+        {
+          "alias": "account_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Account group",
+          "nodegroup_id": "b3500000-0000-4000-8000-00000000000a",
+          "nodeid": "b3500000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "account",
+          "config": {},
+          "datatype": "string",
+          "exportable": false,
+          "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Account",
+          "nodegroup_id": "b3500000-0000-4000-8000-00000000000a",
+          "nodeid": "b3500000-0000-4000-8000-00000000000b",
+          "ontologyclass": null,
+          "parentproperty": null,
+          "sortorder": 0
+        }
+      ],
+      "root": {
+        "alias": "event",
+        "datatype": "semantic",
+        "graph_id": "b3000000-0000-4000-8000-0000000000a0",
+        "istopnode": true,
+        "name": "Event",
+        "nodeid": "b3f00000-0000-4000-8000-0000000000a1",
+        "ontologyclass": [
+          "http://www.cidoc-crm.org/cidoc-crm/E5_Event"
+        ]
+      }
+    }
+  ]
+}

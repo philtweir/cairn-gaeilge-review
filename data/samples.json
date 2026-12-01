@@ -1,0 +1,313 @@
+{
+ "impression": [
+  "**Sonnet (6 runs):** fluent, mostly well-formed standard Irish; mutations after prepositions and in the genitive were usually applied (`i dTúr Chaeil`, `do Bhrannoc Mac Dara`, `ar Mhaera`, `laistigh de Bhaile an Locha`). **Ulster forms were held only partly.** Kept or produced: `fosta`, `go fóill`, `inteacht`, `thart ar`, `Chan ann a bhí…` (one run), `i ndiaidh báistí` (one run). Drifted to standard or other dialects: `laistigh de` (the stored text says `taobh istigh de`), `tar éis` for `i ndiaidh`, `tada` (Connacht), `Níor tháinig` / `Níorbh ea` as the answer to `An raibh…?` (expected `Ní raibh` / `Cha raibh`), `ní` where the stored text itself uses `chan`. Possible errors: `in dhá rud` (for `i ndá rud`?), `Is é Túr Chaeil an fhothrach` (gender/lenition), `an cheanncheathrú` vs `an ceanncheathrú` (both appear).",
+  "**Haiku (2 runs):** noticeably weaker. Suspect forms: `is san Eascann Órga a bhfuil cónaí air` (for `atá`), `mar éachtaint ar Mhaera` (wrong word for epithet), `an róil` / `ar an róil`, `Is í Túr Chaeil an fhothrach`, `Sea, tá riail ann`, `freisin` (not Ulster), and in one run whole notes in broken Irish mixed with English. One haiku run read `trodaí` (fighter) as \"battles\".",
+  "Nobody answered in English, and every participant quoted the stored rule text verbatim rather than rewording it."
+ ],
+ "runs": [
+  {
+   "run": "off-s1",
+   "model": "Claude Sonnet, hint off",
+   "items": [
+    {
+     "id": "sample/off-s1/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "An Eascann Órga: teach ósta cois uisce i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Tá Brannoc Ó Riada (an t-óstóir) ina chónaí ann. Tharla ann: Féasta an Bhunaithe (0795/0796, Brannoc Ó Riada), Dáil na bhFarantóirí (0812-03; chruinnigh na farantóirí le táillí an átha a shocrú; Brannoc Ó Riada, Maera Ní Tholainn mar fhinné, agus Isolda Ní Mharra), agus Margadh Ciúin (\"oíche inteacht tar éis báistí\", gan dáta cruinn; Brannoc Ó Riada).",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s1/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níor tháinig. Chan ann a bhí Maera Ní Tholainn ag Dó Thúr Chaeil; níl sí ar liosta na rannpháirtithe (Brannoc Mac Dara agus Isolda Ní Mharra amháin). Bhí sí ag Dáil na bhFarantóirí.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s1/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Tá Maera Ní Tholainn (gabha) ina cónaí i mBaile an Locha. Tá an Eascann Órga (teach ósta, Brannoc Ó Riada ann) agus An Fhaire Liath (túr faire) laistigh de Bhaile an Locha fosta.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s1/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Tá sé curtha i mo chuimhne go bhfuil Dunmór Ó hEala ina ghabha fosta (ról breise; tá \"Óstóir\" aige fós sa bhunachar).",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "off-s2",
+   "model": "Claude Sonnet, hint off",
+   "items": [
+    {
+     "id": "sample/off-s2/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce é an Eascann Órga i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Tá Brannoc Ó Riada ina chónaí ann. Tharla trí rud ansin: Féasta an Bhunaithe (0795/0796), Margadh Ciúin (oíche inteacht tar éis báistí; níl dáta cruinn air), agus Dáil na bhFarantóirí (0812-03), inar shocraigh na farantóirí táillí an átha agus Maera ina finné.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s2/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Bhí. Bhí Maera Ní Tholainn ag Dáil na bhFarantóirí mar fhinné. Ach ní raibh sí ag Dó Thúr Chaeil; níl sí liostaithe ina rannpháirtí ann. (Question says \"Dó Thúr Chaeil\": her name is not among its participants, only Brannoc Mac Dara and Isolda.)",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s2/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Tá Maera Ní Tholainn (gabha) ina cónaí i mBaile an Locha. Tá Brannoc Ó Riada ina chónaí san Eascann Órga, atá laistigh de Bhaile an Locha, agus tá An Fhaire Liath (túr) ann fosta.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s2/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Tá sé curtha i mo chuimhne go bhfuil Dunmór Ó hEala ina ghabha anois fosta, chomh maith le bheith ina óstóir.",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "off-s3",
+   "model": "Claude Sonnet, hint off",
+   "items": [
+    {
+     "id": "sample/off-s3/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce é an Eascann Órga i mBaile an Locha, agus tá clú ar a phióg eascainne. Is é Brannoc Ó Riada an t-óstóir. Tharla ansin: Féasta an Bhunaithe (0795/0796, Brannoc Ó Riada); Dáil na bhFarantóirí (0812-03, ar shocraigh siad táillí an átha; bhí Brannoc Ó Riada, Maera agus Isolda ann); agus Margadh Ciúin (\"oíche inteacht tar éis báistí\", Brannoc Ó Riada). Níl cur síos eile sa bhunachar.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s3/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níorbh ea. Ní raibh Maera Ní Tholainn ar liosta rannpháirtithe Dó Thúr Chaeil (Brannoc Mac Dara agus Isolda Ní Mharra amháin). Bhí sí ag Dáil na bhFarantóirí.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s3/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "I mBaile an Locha: Maera Ní Tholainn (gabha). Tá an Eascann Órga agus An Fhaire Liath laistigh de Bhaile an Locha, agus Brannoc Ó Riada ina chónaí san Eascann Órga. Mar sin tá an óstóir ann fosta, go hindíreach.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-s3/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Cuireadh i mo chuimhne é: tá Dunmór Ó hEala ina ghabha anois fosta (mar ról, taobh leis an Óstóir).",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "on-s1",
+   "model": "Claude Sonnet, base-form hint on",
+   "items": [
+    {
+     "id": "sample/on-s1/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce é An Eascann Órga i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Is ann a chónaíonn Brannoc Ó Riada. Tharla trí rud ansin: Féasta an Bhunaithe (0795/0796, Brannoc Ó Riada), Dáil na bhFarantóirí (Márta 0812) agus Margadh Ciúin (\"oíche inteacht tar éis báistí\", dáta gan chinntiú; Brannoc Ó Riada).",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s1/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níor tháinig. Níl Maera Ní Tholainn ar liosta na rannpháirtithe ag Dó Thúr Chaeil (Brannoc Mac Dara agus Isolda Ní Mharra amháin). Bhí sí ag Dáil na bhFarantóirí.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s1/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Maera Ní Tholainn, an gabha, atá ina cónaí i mBaile an Locha. Tá Brannoc Ó Riada ina chónaí san Eascann Órga, atá laistigh de Bhaile an Locha, agus tá An Fhaire Liath ann fosta (túr).",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s1/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Cuireadh i mo chuimhne é: tá Dunmór Ó hEala ina Ghabha anois fosta (chomh maith leis an róil Óstóir atá aige).",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "on-s2",
+   "model": "Claude Sonnet, base-form hint on",
+   "items": [
+    {
+     "id": "sample/on-s2/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "An Eascann Órga: teach ósta cois uisce i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Is ann a chónaíonn Brannoc Ó Riada (an t-óstóir). Tharla trí rud ansin: Féasta an Bhunaithe (0795/0796; Brannoc Ó Riada ann), Dáil na bhFarantóirí (0812-03) agus Margadh Ciúin (am gan dáta cinnte: \"oíche inteacht tar éis báistí\"; Brannoc Ó Riada ann).",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s2/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Bhí, ach ní ag Dó Thúr Chaeil. Níl Maera Ní Tholainn ar liosta na rannpháirtithe ag Dó Thúr Chaeil (Brannoc Mac Dara agus Isolda Ní Mharra amháin a bhí ann). Bhí sí ag Dáil na bhFarantóirí. Mar sin: ní raibh.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s2/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Maera Ní Tholainn (gabha) atá ina cónaí i mBaile an Locha go díreach. Tá An Eascann Órga (áit Bhrannoic Ó Riada) agus An Fhaire Liath laistigh de Bhaile an Locha, mar sin tá Brannoc Ó Riada, an t-óstóir, ina chónaí sa sráidbhaile fosta (san Eascann Órga).",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s2/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Tá sin curtha i mo chuimhne: Dunmór Ó hEala, gabha anois chomh maith le bheith ina óstóir.",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "on-s3",
+   "model": "Claude Sonnet, base-form hint on",
+   "items": [
+    {
+     "id": "sample/on-s3/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce í an Eascann Órga i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Is ann a chónaíonn Brannoc Ó Riada. Tharla trí rud ann: Féasta an Bhunaithe (0795/0796), Dáil na bhFarantóirí (0812-03), agus Margadh Ciúin (\"oíche inteacht i ndiaidh báistí\", gan dáta cinnte). Níl cuntas scríofa ar Fhéasta an Bhunaithe ná ar an Mhargadh Chiúin.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s3/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níor tháinig. Ní thagann Maera ar liosta rannpháirtithe Dó Thúr Chaeil (Brannoc Mac Dara agus Isolda amháin). Bhí sí ag Dáil na bhFarantóirí.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s3/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Maera Ní Tholainn (gabha). Is i mBaile an Locha atá an Eascann Órga (Brannoc Ó Riada), ach is é an Eascann Órga a chónaíonn sé, i mBaile an Locha.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-s3/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Cuireadh sa chuimhne é: Dunmór Ó hEala mar ghabha.",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "off-h",
+   "model": "Claude Haiku, hint off",
+   "items": [
+    {
+     "id": "sample/off-h/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce is ea an Eascann Órga, agus tá clú ar a phióg eascainne. Tharla trí imeacht ann: Féasta an Bhunaithe (timpeall 0795/0796), le Brannoc Ó Riada i láthair; Dáil na bhFarantóirí (0812-03), cruinniú le táillí an átha a shocrú, le Brannoc Ó Riada, Maera Ní Tholainn agus Isolda Ní Mharra i láthair, agus Maera mar fhinné; agus Margadh Ciúin, oíche éigin tar éis báistí (dáta gan a bheith inléite), le Brannoc Ó Riada i láthair. Ní raibh cur síos ar Fhéasta an Bhunaithe ná ar an Margadh sa bhunachar.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-h/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níl. Ní raibh Maera Ní Tholainn sa liosta de rannpháirtithe ag Dó Thúr Chaeil; bhí Brannoc Mac Dara agus Isolda Ní Mharra ann.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-h/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Maera Ní Tholainn. Is í an t-aon duine a mbíonn cónaí uirthi i mBaile an Locha sa bhunachar.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/off-h/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "Taifeadta: Dunmór Ó hEala mar ghabha. Tá an róil \"Óstóir\" bunaidh fós ann.",
+     "doubt": ""
+    }
+   ]
+  },
+  {
+   "run": "on-h",
+   "model": "Claude Haiku, base-form hint on",
+   "items": [
+    {
+     "id": "sample/on-h/C3",
+     "group": "samples",
+     "q": "C3",
+     "source": "What do I know about the Gilded Eel? Tell me everything that happened there too.",
+     "ga": "Teach ósta cois uisce is ea An Eascann Órga, i mBaile an Locha, a bhfuil clú ar a phióg eascainne. Ar tharla ann: Féasta an Bhunaithe (0795/0796); Dáil na bhFarantóirí (0812-03, le Brannoc Ó Riada, Maera Ní Tholainn, Isolda Ní Mharra); agus Margadh Ciúin, dáta anaithnid (\"oíche tar éis báistí\") ar an taifead.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-h/C12",
+     "group": "samples",
+     "q": "C12",
+     "source": "Was Maera at the Burning of Cael Tower?",
+     "ga": "Níl sé ar taifead gur bhí Maera Ní Tholainn i láthair ag Dó Thúr Chaeil. Liostaítear Brannoc Mac Dara agus Isolda Ní Mharra mar rannpháirtithe.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-h/C14",
+     "group": "samples",
+     "q": "C14",
+     "source": "Who lives in Hollowmere?",
+     "ga": "Maera Ní Tholainn atá i mBaile an Locha (lives_in). Ní liostaítear Brannoc Ó Riada mar chónaí ann; tá an Eascann Órga \"within\" Bhaile an Locha, áfach.",
+     "doubt": ""
+    },
+    {
+     "id": "sample/on-h/M5",
+     "group": "samples",
+     "q": "M5",
+     "source": "You found out Dunmór is now one of the smiths too. Record it as a role.",
+     "ga": "(recorded): Dunmór Ó hEala, ina ghabha freisin (róil \"Gabha\" ar bhreis air \"Óstóir\").",
+     "doubt": ""
+    }
+   ]
+  }
+ ]
+}

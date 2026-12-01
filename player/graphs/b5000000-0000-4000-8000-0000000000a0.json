@@ -1,0 +1,302 @@
+{
+  "graph": [
+    {
+      "cards": [
+        {
+          "active": true,
+          "cardid": "839ca44c-77b5-5a1d-986b-9c7529f3ffd4",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Label",
+            "ga": "Ainm"
+          },
+          "nodegroup_id": "b5000000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "29779943-7c45-5937-9ce3-385cf72dafff",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Category",
+            "ga": "Catagóir"
+          },
+          "nodegroup_id": "b5100000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        },
+        {
+          "active": true,
+          "cardid": "9011ad91-636f-55d1-992e-521df8a4da79",
+          "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+          "constraints": [],
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "helpenabled": false,
+          "helptext": {
+            "en": ""
+          },
+          "helptitle": {
+            "en": ""
+          },
+          "instructions": {
+            "en": ""
+          },
+          "name": {
+            "en": "Text",
+            "ga": "Téacs"
+          },
+          "nodegroup_id": "b5200000-0000-4000-8000-00000000000a",
+          "sortorder": 0,
+          "visible": true
+        }
+      ],
+      "cards_x_nodes_x_widgets": [
+        {
+          "card_id": "839ca44c-77b5-5a1d-986b-9c7529f3ffd4",
+          "config": {},
+          "id": "0991d099-405f-5417-b07a-906d93ca04a9",
+          "label": {
+            "en": "Label",
+            "ga": "Ainm"
+          },
+          "node_id": "b5000000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "29779943-7c45-5937-9ce3-385cf72dafff",
+          "config": {},
+          "id": "6d292c82-7655-5b7f-a72c-c76cf77a7091",
+          "label": {
+            "en": "Category",
+            "ga": "Catagóir"
+          },
+          "node_id": "b5100000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        },
+        {
+          "card_id": "9011ad91-636f-55d1-992e-521df8a4da79",
+          "config": {},
+          "id": "80bd5ec1-c474-50ea-a73c-b721afbeb598",
+          "label": {
+            "en": "Text",
+            "ga": "Téacs"
+          },
+          "node_id": "b5200000-0000-4000-8000-00000000000b",
+          "sortorder": 0,
+          "visible": true,
+          "widget_id": "10000000-0000-0000-0000-000000000001"
+        }
+      ],
+      "edges": [
+        {
+          "domainnode_id": "b5f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "label-e1",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5000000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b5000000-0000-4000-8000-00000000000a",
+          "edgeid": "label-e2",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5000000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b5f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "category-e1",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5100000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b5100000-0000-4000-8000-00000000000a",
+          "edgeid": "category-e2",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5100000-0000-4000-8000-00000000000b"
+        },
+        {
+          "domainnode_id": "b5f00000-0000-4000-8000-0000000000a1",
+          "edgeid": "text-e1",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5200000-0000-4000-8000-00000000000a"
+        },
+        {
+          "domainnode_id": "b5200000-0000-4000-8000-00000000000a",
+          "edgeid": "text-e2",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "rangenode_id": "b5200000-0000-4000-8000-00000000000b"
+        }
+      ],
+      "graphid": "b5000000-0000-4000-8000-0000000000a0",
+      "name": {
+        "en": "Rule",
+        "ga": "Riail"
+      },
+      "nodegroups": [
+        {
+          "cardinality": "n",
+          "nodegroupid": "b5000000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b5100000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        },
+        {
+          "cardinality": "n",
+          "nodegroupid": "b5200000-0000-4000-8000-00000000000a",
+          "parentnodegroup_id": null
+        }
+      ],
+      "nodes": [
+        {
+          "alias": "rule",
+          "datatype": "semantic",
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "istopnode": true,
+          "name": "Rule",
+          "nodeid": "b5f00000-0000-4000-8000-0000000000a1",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"
+          ]
+        },
+        {
+          "alias": "label_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Label group",
+          "nodegroup_id": "b5000000-0000-4000-8000-00000000000a",
+          "nodeid": "b5000000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "label",
+          "config": {},
+          "datatype": "string",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Label",
+          "nodegroup_id": "b5000000-0000-4000-8000-00000000000a",
+          "nodeid": "b5000000-0000-4000-8000-00000000000b",
+          "ontologyclass": null,
+          "parentproperty": null,
+          "sortorder": 0
+        },
+        {
+          "alias": "category_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Category group",
+          "nodegroup_id": "b5100000-0000-4000-8000-00000000000a",
+          "nodeid": "b5100000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "category",
+          "config": {
+            "controlledList": "d1000000-0000-4000-8000-000000000004"
+          },
+          "datatype": "reference",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Category",
+          "nodegroup_id": "b5100000-0000-4000-8000-00000000000a",
+          "nodeid": "b5100000-0000-4000-8000-00000000000b",
+          "ontologyclass": [
+            "http://www.cidoc-crm.org/cidoc-crm/E55_Type"
+          ],
+          "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+          "sortorder": 0
+        },
+        {
+          "alias": "text_group",
+          "datatype": "semantic",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": true,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Text group",
+          "nodegroup_id": "b5200000-0000-4000-8000-00000000000a",
+          "nodeid": "b5200000-0000-4000-8000-00000000000a",
+          "sortorder": 0
+        },
+        {
+          "alias": "text",
+          "config": {},
+          "datatype": "string",
+          "exportable": false,
+          "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+          "is_collector": false,
+          "isrequired": false,
+          "issearchable": true,
+          "istopnode": false,
+          "name": "Text",
+          "nodegroup_id": "b5200000-0000-4000-8000-00000000000a",
+          "nodeid": "b5200000-0000-4000-8000-00000000000b",
+          "ontologyclass": null,
+          "parentproperty": null,
+          "sortorder": 0
+        }
+      ],
+      "root": {
+        "alias": "rule",
+        "datatype": "semantic",
+        "graph_id": "b5000000-0000-4000-8000-0000000000a0",
+        "istopnode": true,
+        "name": "Rule",
+        "nodeid": "b5f00000-0000-4000-8000-0000000000a1",
+        "ontologyclass": [
+          "http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"
+        ]
+      }
+    }
+  ]
+}
